@@ -189,6 +189,15 @@
     <a href="https://github.com/pratyush-max/NLP_MEDLABEL_NTF">
       <img src="https://raw.githubusercontent.com/pratyush-max/pratyush-max/main/assets/project11.svg?v=1" alt="MedLabel-NER India" width="410" style="max-width: 48%; border-radius: 8px; margin: 5px;" />
     </a>
+    <a href="https://github.com/pratyush-max/NLP-Assignment-1-Text-Processing-Embedding">
+      <img src="https://raw.githubusercontent.com/pratyush-max/pratyush-max/main/assets/project12.svg?v=1" alt="NLP Text Processing and Word Embeddings" width="410" style="max-width: 48%; border-radius: 8px; margin: 5px;" />
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/pratyush-max/NLP-Assignment-2-Data-Augmentation-LSTM">
+      <img src="https://raw.githubusercontent.com/pratyush-max/pratyush-max/main/assets/project13.svg?v=1" alt="NLP Data Augmentation and LSTM Classification" width="410" style="max-width: 48%; border-radius: 8px; margin: 5px;" />
+    </a>
   </p>
 
   <br />
@@ -255,10 +264,20 @@
           <td style="padding: 10px;">Two-stage DistilBERT + TF-IDF dark-pattern detector mapped to India's CCPA 2023 guidelines with leakage-controlled splits.</td>
           <td style="padding: 10px; color: #8A2BE2;">0.891 LogReg / 0.833 DistilBERT F1</td>
         </tr>
-        <tr>
+        <tr style="border-bottom: 1px solid rgba(0,247,255,0.1);">
           <td style="padding: 10px;"><strong>11 // MEDLABEL_NER</strong></td>
           <td style="padding: 10px;">Non-Transformer Char-CNN + FastText + BiLSTM-CRF medicine NER, 249k-brand normaliser, and duplicate-ingredient alerts.</td>
           <td style="padding: 10px; color: #00F7FF;">0.892 Challenge F1 / 10/10 Alerts</td>
+        </tr>
+        <tr style="border-bottom: 1px solid rgba(0,247,255,0.1);">
+          <td style="padding: 10px;"><strong>12 // NLP_EMBEDDINGS</strong></td>
+          <td style="padding: 10px;">Tokenization, WordNet lemmatization, sparse BoW &amp; TF-IDF representations, and 10D Word2Vec embeddings with 2D PCA projection.</td>
+          <td style="padding: 10px; color: #8A2BE2;">52-Word Vocab / Cosine Sim</td>
+        </tr>
+        <tr>
+          <td style="padding: 10px;"><strong>13 // LSTM_AUGMENT</strong></td>
+          <td style="padding: 10px;">Leakage-free WordNet synonym augmentation on imbalanced SMS text paired with 50D Word2Vec embeddings and an LSTM classifier.</td>
+          <td style="padding: 10px; color: #00F7FF;">98.55% Accuracy / 0.939 F1</td>
         </tr>
       </tbody>
     </table>
